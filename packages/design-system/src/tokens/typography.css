@@ -1,0 +1,25 @@
+:root {
+  /* Font weights */
+  --pm-text-display: 700;
+  --pm-text-h1: 600;
+  --pm-text-h2: 600;
+  --pm-text-h3: 600;
+  --pm-text-h4: 600;
+  --pm-text-body-lg: 400;
+  --pm-text-body-md: 400;
+  --pm-text-body-sm: 600;
+  --pm-text-caption: 700;
+  --pm-text-code: 500;
+
+  /* Font sizes */
+  --pm-font-size-display: 1rem;
+  --pm-font-size-h1: 0.7143rem;
+  --pm-font-size-h2: 0.5714rem;
+  --pm-font-size-h3: 0.4286rem;
+  --pm-font-size-h4: 0.3571rem;
+  --pm-font-size-body-lg: 0.3214rem;
+  --pm-font-size-body-md: 0.2857rem;
+  --pm-font-size-body-sm: 0.25rem;
+  --pm-font-size-caption: 0.25rem;
+  --pm-font-size-code: 0.2143rem;
+}
