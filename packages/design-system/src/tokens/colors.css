@@ -1,0 +1,113 @@
+/* Globais */
+:root {
+  /* Caramelo - Brand / Primary buttons, highlights and mascots */
+  --pm-caramelo-50: #fff6e8;
+  --pm-caramelo-100: #fee8c7;
+  --pm-caramelo-200: #fcd08f;
+  --pm-caramelo-300: #f7b766;
+  --pm-caramelo-400: #f2a24c;
+  --pm-caramelo-500: #de8426;
+  --pm-caramelo-600: #b35f0c;
+  --pm-caramelo-700: #9a4e0f;
+  --pm-caramelo-800: #6f3609;
+  --pm-caramelo-900: #3f1e06;
+
+  /* Terra - Neutral / Texts, borders and superfícies */
+  --pm-terra-50: #fffaf2;
+  --pm-terra-100: #fbefdd;
+  --pm-terra-200: #e8d3b6;
+  --pm-terra-400: #b79672;
+  --pm-terra-500: #8a6a50;
+  --pm-terra-600: #6b4a31;
+  --pm-terra-800: #3d2616;
+  --pm-terra-900: #2a170a;
+
+  /* Meta - Success / Confirmation and status confirmation */
+  --pm-meta-50: #e6f6ec;
+  --pm-meta-100: #bfe8ce;
+  --pm-meta-300: #5cbb82;
+  --pm-meta-500: #26965a;
+  --pm-meta-700: #17703d;
+  --pm-meta-900: #0b3d21;
+
+  /* Anil - Info and Focus / Links, focus and Neutral warnings */
+  --pm-anil-50: #e7f0fd;
+  --pm-anil-100: #c3d9f8;
+  --pm-anil-300: #6e9fea;
+  --pm-anil-500: #2f6fd6;
+  --pm-anil-700: #1a56b8;
+  --pm-anil-900: #0f2f6b;
+
+  /* Ipê - Attention / Alerts and highlights */
+  --pm-ipê-50: #fff8d6;
+  --pm-ipê-100: #ffec99;
+  --pm-ipê-300: #ffd93d;
+  --pm-ipê-500: #f5be0b;
+  --pm-ipê-700: #8a6500;
+  --pm-ipê-900: #4a3600;
+
+  /* Urucum - Error / Errors, destructive actions and invalid inputs */
+  --pm-urucum-50: #fdecea;
+  --pm-urucum-100: #f9c9c4;
+  --pm-urucum-300: #ee7a6f;
+  --pm-urucum-500: #d6392e;
+  --pm-urucum-700: #b3261e;
+  --pm-urucum-900: #5f120d;
+
+  /* Boto - Enphasis / Empty state, tags and illustrations */
+  --pm-boto-50: #ffeaf1;
+  --pm-boto-100: #ffc9dc;
+  --pm-boto-300: #f78fb2;
+  --pm-boto-500: #e8528c;
+  --pm-boto-700: #b8225f;
+  --pm-boto-900: #5c0e30;
+
+  /* Igarapé - Enphasis cold / details in illustrations */
+  --pm-igarapé-50: #e2f7f8;
+  --pm-igarapé-100: #b3e9ec;
+  --pm-igarapé-300: #5cc9d0;
+  --pm-igarapé-500: #1fa3ad;
+  --pm-igarapé-700: #0b7a84;
+  --pm-igarapé-900: #05393f;
+
+  /* Background colors */
+  --pm-background: var(--pm-caramelo-50);
+  --pm-surface: #ffffff;
+
+  /* Primary colors */
+  --pm-text: var(--pm-terra-900);
+  --pm-primary: var(--pm-caramelo-400);
+  --pm-primary-hover: var(--pm-caramelo-500);
+  --pm-brand-text: var(--pm-caramelo-700);
+
+  /* Secondary colors */
+  --pm-text-muted: var(--pm-terra-600);
+
+  /* Warning colors */
+  --pm-warning: var(--pm-ipê-900);
+  --pm-success: var(--pm-meta-700);
+  --pm-danger: var(--pm-urucum-700);
+  --pm-info: var(--pm-anil-700);
+
+  /* Border colors */
+  --pm-border: var(--pm-terra-200);
+  --pm-border-strong: var(--pm-terra-500);
+}
+
+/* Dark Colors */
+
+[data-theme="dark"] {
+  --pm-background: ;
+  --pm-surface: ;
+  --pm-text: ;
+  --pm-primary: ;
+  --pm-primary-hover: ;
+  --pm-brand-text: ;
+  --pm-text-muted: ;
+  --pm-warning: ;
+  --pm-success: ;
+  --pm-danger: ;
+  --pm-info: ;
+  --pm-border: ;
+  --pm-border-strong: ;
+}

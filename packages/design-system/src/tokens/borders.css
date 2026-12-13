@@ -1,0 +1,18 @@
+:root {
+  /* Border radius */
+  --pm-radius-sm: 6px;
+  --pm-radius-md: 12px;
+  --pm-radius-lg: 20px;
+  --pm-radius-full: 9999px;
+
+  /* Border width */
+  --pm-border-width-sm: 1px;
+  --pm-border-width-md: 2px;
+  --pm-border-width-lg: 4px;
+
+  /* Border Shadow */
+  --pm-shadow-sm: box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  --pm-shadow-md: box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  --pm-shadow-lg: box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+  --pm-shadow-xl: box-shadow: rgba(240, 46, 170, 0.4) 0px 5px;
+}
