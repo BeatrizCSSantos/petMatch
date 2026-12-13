@@ -1,0 +1,13 @@
+{
+    "name": "petMatch",
+    "private": true,
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ],
+    "scripts": {
+        "build": "npm run build --workspace=@petMatch/design-system",
+        "test": "npm run test --workspace=@petMatch/design-system",
+        "storybook": "npm run storybook --workspace=@petMatch/design-system"
+    }
+}
